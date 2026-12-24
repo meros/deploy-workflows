@@ -41,7 +41,7 @@ on:
       firebase_tools:
         description: Pinned firebase-tools version
         type: string
-        default: '15.31.0'
+        default: '15.40.0'
 
 env:
   WIF_PROVIDER: projects/37689603335/locations/global/workloadIdentityPools/github/providers/github
